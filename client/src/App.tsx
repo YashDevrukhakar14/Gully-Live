@@ -26,7 +26,7 @@ const socket: Socket = io({ autoConnect: false });
 export default function App() {
   const [screen, setScreen] = useState<Screen>("Home");
   const [selectedMatch, setSelectedMatch] = useState<Match>(() => matches.find((match) => match.video) ?? matches[0]);
-  const [name, setName] = useState(() => localStorage.getItem("gully-name") || "Riya");
+  const [name, setName] = useState(() => localStorage.getItem("gully-name") || "Yash");
   const [premium, setPremium] = useState(() => localStorage.getItem("gully-premium") === "true");
   const [query, setQuery] = useState("");
   const [searchTab, setSearchTab] = useState("Top");
