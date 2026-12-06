@@ -1,0 +1,52 @@
+[
+  {
+    "type": "score",
+    "title": "A steady start",
+    "detail": "The opening stand gets the board moving.",
+    "facts": [
+      0,
+      127
+    ],
+    "time": 127
+  },
+  {
+    "type": "boundary",
+    "title": "Into the gap!",
+    "detail": "A crisp shot races away for four.",
+    "facts": [
+      4,
+      254
+    ],
+    "time": 254
+  },
+  {
+    "type": "wicket",
+    "title": "A breakthrough",
+    "detail": "A sharp moment changes the partnership.",
+    "facts": [
+      1,
+      381
+    ],
+    "time": 381
+  },
+  {
+    "type": "milestone",
+    "title": "A useful stand",
+    "detail": "The pair bring up a valuable partnership.",
+    "facts": [
+      50,
+      508
+    ],
+    "time": 508
+  },
+  {
+    "type": "probability",
+    "title": "Momentum swings",
+    "detail": "The win chance shifts to 64%.",
+    "facts": [
+      64,
+      635
+    ],
+    "time": 635
+  }
+]
