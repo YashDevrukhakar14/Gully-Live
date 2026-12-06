@@ -1,0 +1,7 @@
+[
+  {"name":"Rohit Sharma","team":"India","role":"Batter"},
+  {"name":"Virat Kohli","team":"India","role":"Batter"},
+  {"name":"Jasprit Bumrah","team":"India","role":"Bowler"},
+  {"name":"Pat Cummins","team":"Australia","role":"Bowler"},
+  {"name":"Steve Smith","team":"Australia","role":"Batter"}
+]

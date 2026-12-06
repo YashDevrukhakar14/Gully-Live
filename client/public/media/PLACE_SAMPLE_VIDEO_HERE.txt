@@ -1,0 +1,4 @@
+The MI-RCB match fixture is configured to use:
+IPL 2026 M20 MI vs RCB - Match H.mp4
+
+Only use footage you own or are licensed to use. For another clip, update its video path in client/public/data/matches.json.

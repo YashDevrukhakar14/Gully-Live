@@ -1,0 +1,14 @@
+[
+  {"id":"m1","teams":["India","Australia"],"shortCodes":["IND","AUS"],"series":"Border-Gavaskar Series","venue":"Narendra Modi Stadium, Ahmedabad","status":"live","score":"IND 184/4 · 27.3 ov"},
+  {"id":"m2","teams":["Mumbai Indians","Royal Challengers Bengaluru"],"shortCodes":["MI","RCB"],"series":"Indian Premier League","venue":"Wankhede Stadium, Mumbai","status":"upcoming","score":"Today · 7:30 PM","startTime":"Today · 7:30 PM","video":"/media/IPL%202026%20M20%20MI%20vs%20RCB%20-%20Match%20H.mp4"},
+  {"id":"m3","teams":["England","South Africa"],"shortCodes":["ENG","SA"],"series":"Summer Test Series","venue":"Lord's, London","status":"upcoming","score":"Tomorrow · 3:00 PM"},
+  {"id":"m4","teams":["Chennai Super Kings","Rajasthan Royals"],"shortCodes":["CSK","RR"],"series":"Indian Premier League","venue":"MA Chidambaram Stadium","status":"upcoming","score":"Fri · 7:30 PM"},
+  {"id":"m5","teams":["New Zealand","Pakistan"],"shortCodes":["NZ","PAK"],"series":"Coastal T20 Cup","venue":"Eden Park, Auckland","status":"completed","score":"NZ won by 6 wickets"},
+  {"id":"m6","teams":["Delhi Capitals","Punjab Kings"],"shortCodes":["DC","PBKS"],"series":"Indian Premier League","venue":"Arun Jaitley Stadium","status":"upcoming","score":"Sat · 3:30 PM"},
+  {"id":"m7","teams":["India","Sri Lanka"],"shortCodes":["IND","SL"],"series":"Island Tour","venue":"R. Premadasa Stadium","status":"completed","score":"India won by 42 runs"},
+  {"id":"m8","teams":["Sunrisers Hyderabad","Gujarat Titans"],"shortCodes":["SRH","GT"],"series":"Indian Premier League","venue":"Rajiv Gandhi Stadium","status":"upcoming","score":"Sun · 7:30 PM"},
+  {"id":"m9","teams":["West Indies","Bangladesh"],"shortCodes":["WI","BAN"],"series":"Coastal T20 Cup","venue":"Kensington Oval","status":"upcoming","score":"Mon · 6:00 PM"},
+  {"id":"m10","teams":["Kolkata Knight Riders","Lucknow Super Giants"],"shortCodes":["KKR","LSG"],"series":"Indian Premier League","venue":"Eden Gardens, Kolkata","status":"upcoming","score":"Tue · 7:30 PM"},
+  {"id":"m11","teams":["Australia","New Zealand"],"shortCodes":["AUS","NZ"],"series":"Border-Gavaskar Series","venue":"SCG, Sydney","status":"completed","score":"Match drawn"},
+  {"id":"m12","teams":["Royal Challengers Bengaluru","Delhi Capitals"],"shortCodes":["RCB","DC"],"series":"Indian Premier League","venue":"M. Chinnaswamy Stadium","status":"completed","score":"RCB won by 5 wickets"}
+]
